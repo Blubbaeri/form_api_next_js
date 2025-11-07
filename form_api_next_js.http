@@ -1,0 +1,6 @@
+@form_api_next_js_HostAddress = http://localhost:5291
+
+GET {{form_api_next_js_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
